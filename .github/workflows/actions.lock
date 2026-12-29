@@ -19,10 +19,10 @@ workflows:
         - 'dependabot/fetch-metadata@25dd0e34f4fe68f24cc83900b1fe3fe149efef98'
     '.github/workflows/dogfood-gate.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
-        - 'hyperpolymath/deed-ecosystem@0e02a4880013762e92cf5e3f40952bab8a0be412'
-        - 'hyperpolymath/k9-ecosystem@410488f2bc3d8b2539ddf19834b6e1bea9b16ec2'
+        - 'hyperpolymath/deed-ecosystem@be028e3c7893c4681b74ca253e4054b9766aad1f'
+        - 'hyperpolymath/k9-ecosystem@4dddc3999d56caad60cc78d7dd8629d4dd824cae'
     '.github/workflows/instant-sync.yml':
-        - 'peter-evans/repository-dispatch@28959ce8df70de7be546dd1250a005dd32156697'
+        - 'peter-evans/repository-dispatch@3f40440ec41d4ddbb8d5547227de8c83cd0ca85d'
     '.github/workflows/pages.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346'
@@ -77,14 +77,14 @@ dependencies:
         commit: 'sha1-9f3ac506801e8cf9661c4418b85eac599d33e426'
         owner_id: 75048950
         repo_id: 623796603
-    'hyperpolymath/deed-ecosystem@0e02a4880013762e92cf5e3f40952bab8a0be412':
+    'hyperpolymath/deed-ecosystem@be028e3c7893c4681b74ca253e4054b9766aad1f':
         ref: 'main'
-        commit: 'sha1-0e02a4880013762e92cf5e3f40952bab8a0be412'
+        commit: 'sha1-be028e3c7893c4681b74ca253e4054b9766aad1f'
         owner_id: 6759885
         repo_id: 1275649586
-    'hyperpolymath/k9-ecosystem@410488f2bc3d8b2539ddf19834b6e1bea9b16ec2':
+    'hyperpolymath/k9-ecosystem@4dddc3999d56caad60cc78d7dd8629d4dd824cae':
         ref: 'main'
-        commit: 'sha1-410488f2bc3d8b2539ddf19834b6e1bea9b16ec2'
+        commit: 'sha1-4dddc3999d56caad60cc78d7dd8629d4dd824cae'
         owner_id: 6759885
         repo_id: 1275650185
     'hyperpolymath/smtp-notify-action@e384daf6167a7a7567642d6a62060106244d2413':
@@ -92,8 +92,8 @@ dependencies:
         commit: 'sha1-e384daf6167a7a7567642d6a62060106244d2413'
         owner_id: 6759885
         repo_id: 1352485172
-    'peter-evans/repository-dispatch@28959ce8df70de7be546dd1250a005dd32156697':
-        ref: 'v4.0.1'
-        commit: 'sha1-28959ce8df70de7be546dd1250a005dd32156697'
+    'peter-evans/repository-dispatch@3f40440ec41d4ddbb8d5547227de8c83cd0ca85d':
+        ref: 'v4.0.2'
+        commit: 'sha1-3f40440ec41d4ddbb8d5547227de8c83cd0ca85d'
         owner_id: 18365890
         repo_id: 220359305
